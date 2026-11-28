@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harbor Coffee | قهوة مختصة في الإسكندرية</title>
+<meta name="description" content="Harbor Coffee — كافيه قهوة مختصة: منيو، حجز طاولة، وطلب سريع. نموذج تدريبي من تصميم وبرمجة سامح محمود.">
+<meta name="theme-color" content="#12100E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Tajawal:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="#top">
+      <span class="logo-mark">H</span>
+      <span class="logo-txt"><strong>Harbor</strong><small>coffee roasters</small></span>
+    </a>
+    <nav class="links">
+      <a href="#menu">المنيو</a>
+      <a href="#story">حكايتنا</a>
+      <a href="#visit">زورنا</a>
+      <a href="#book">احجز طاولة</a>
+    </nav>
+    <a class="cta" href="#book">اطلب دلوقتي</a>
+    <button class="burger" aria-label="القائمة" aria-expanded="false"><span></span><span></span></button>
+  </div>
+  <div class="mob" hidden>
+    <a href="#menu">المنيو</a><a href="#story">حكايتنا</a><a href="#visit">زورنا</a><a href="#book">احجز طاولة</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="wrap hero-in">
+      <p class="tag">محمّص طازة كل أسبوع · الإسكندرية</p>
+      <h1>قهوة <span>بتتحضّر</span><br>على مزاجك.</h1>
+      <p class="sub">حبوب مختصة من إثيوبيا والبرازيل، بنحمّصها بنفسنا، وبنحضّرها بالطريقة اللي تحبها — من إسبريسو مركّز لفلاتر هادية.</p>
+      <div class="hero-cta">
+        <a class="btn solid" href="#menu">شوف المنيو</a>
+        <a class="btn line" href="#book">احجز طاولة</a>
+      </div>
+      <ul class="facts">
+        <li><strong>3</strong><span>أنواع تحميص</span></li>
+        <li><strong>12</strong><span>مشروب على المنيو</span></li>
+        <li><strong>7ص</strong><span>بنفتح بدري</span></li>
+      </ul>
+    </div>
+    <div class="cup" aria-hidden="true">
+      <div class="steam"><i></i><i></i><i></i></div>
+      <div class="cup-body"></div>
+      <div class="saucer"></div>
+    </div>
+  </section>
+
+  <section class="strip" aria-hidden="true">
+    <div class="strip-in">
+      <span>قهوة مختصة</span><span>تحميص يومي</span><span>حلويات طازة</span><span>واي فاي سريع</span>
+      <span>قهوة مختصة</span><span>تحميص يومي</span><span>حلويات طازة</span><span>واي فاي سريع</span>
+    </div>
+  </section>
+
+  <section class="section" id="menu">
+    <div class="wrap">
+      <header class="head">
+        <p class="kicker">المنيو</p>
+        <h2>اختار اللي على مزاجك</h2>
+        <p>كل الأسعار بالجنيه المصري، وبتتغيّر لو زوّدت حليب أو شراب.</p>
+      </header>
+      <div class="tabs" role="tablist">
+        <button class="tab on" data-cat="all" role="tab" aria-selected="true">الكل</button>
+        <button class="tab" data-cat="hot" role="tab" aria-selected="false">سخن</button>
+        <button class="tab" data-cat="cold" role="tab" aria-selected="false">بارد</button>
+        <button class="tab" data-cat="sweet" role="tab" aria-selected="false">حلويات</button>
+      </div>
+      <div class="menu-grid" id="menuGrid">
+        <article class="item" data-cat="hot">
+          <div class="item-top"><h3>إسبريسو دوبل</h3><span class="price">45</span></div>
+          <p>شوتين من تحميصة العلامة، كريمة كرملية وقاعدة شوكولاتة.</p>
+        </article>
+        <article class="item" data-cat="hot">
+          <div class="item-top"><h3>فلات وايت</h3><span class="price">65</span></div>
+          <p>إسبريسو مع حليب مخملي، متوازن ومش حلو زيادة.</p>
+        </article>
+        <article class="item" data-cat="hot">
+          <div class="item-top"><h3>V60 إثيوبيا</h3><span class="price">75</span></div>
+          <p>فلتر فاتح بنوتات ياسمين وخوخ، تحضير يدوي على الطلب.</p>
+        </article>
+        <article class="item" data-cat="cold">
+          <div class="item-top"><h3>آيس لاتيه</h3><span class="price">70</span></div>
+          <p>إسبريسو مثلج مع حليب بارد وتلج، منعش في الحر.</p>
+        </article>
+        <article class="item" data-cat="cold">
+          <div class="item-top"><h3>كولد برو 12 ساعة</h3><span class="price">80</span></div>
+          <p>تنقيط بارد لمدة 12 ساعة، حلاوة طبيعية من غير سكر.</p>
+        </article>
+        <article class="item" data-cat="cold">
+          <div class="item-top"><h3>سبانش لاتيه</h3><span class="price">85</span></div>
+          <p>حليب مكثف محلّى مع إسبريسو وتلج، حلو ومظبوط.</p>
+        </article>
+        <article class="item" data-cat="sweet">
+          <div class="item-top"><h3>كرواسون لوز</h3><span class="price">60</span></div>
+          <p>عجينة مورّقة بالزبدة مع كريمة لوز، بتتخبز الصبح.</p>
+        </article>
+        <article class="item" data-cat="sweet">
+          <div class="item-top"><h3>تشيز كيك بصلة</h3><span class="price">70</span></div>
+          <p>قاعدة بسكويت زبدة، طبقة تشيز ناعمة، وكومبوت فراولة.</p>
+        </article>
+      </div>
+      <p class="menu-note">* المنيو نموذجي للعرض — الأسعار والمنتجات خيالية ومش مرتبطة بمحل حقيقي.</p>
+    </div>
+  </section>
+
+  <section class="story" id="story">
+    <div class="wrap story-in">
+      <div class="story-art" aria-hidden="true">
+        <div class="bag"><span>Harbor</span><small>ETHIOPIA · 250g</small></div>
+        <div class="beans"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+      <div class="story-copy">
+        <p class="kicker">حكايتنا</p>
+        <h2>من الحبة للفنجان، بنعمل كل حاجة بإيدينا</h2>
+        <p>بدأنا بمحمصة صغيرة في شارع هادي، بفكرة واحدة: قهوة تتحضّر صح وبسعر معقول. بنشتري الحبوب الخضرا من مزارع بنعرفها، بنحمّصها عندنا كل أسبوع، وبنكتب على كل كيس تاريخ التحميص.</p>
+        <ul class="points">
+          <li><span>01</span> حبوب مختصة بدرجة تقييم 84+</li>
+          <li><span>02</span> تحميص أسبوعي على دفعات صغيرة</li>
+          <li><span>03</span> باريستا بيشرحلك اللي بتشربه</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="book">
+    <div class="wrap book-in">
+      <div class="book-copy">
+        <p class="kicker">حجز طاولة</p>
+        <h2>احجز قبل ما تيجي</h2>
+        <p>سيب بياناتك وهنأكدلك الحجز على واتساب في خلال ساعة. لو جاي مجموعة كبيرة، اكتب العدد في الملاحظات.</p>
+        <ul class="hours">
+          <li><span>السبت — الخميس</span><strong>7:00 ص — 12:00 م</strong></li>
+          <li><span>الجمعة</span><strong>9:00 ص — 1:00 ص</strong></li>
+        </ul>
+      </div>
+      <form class="book-form" novalidate>
+        <label>الاسم<input type="text" name="name" placeholder="اسمك" required></label>
+        <label>رقم الموبايل<input type="tel" name="phone" placeholder="01xxxxxxxxx" inputmode="tel" required></label>
+        <div class="row">
+          <label>اليوم<input type="date" name="date" required></label>
+          <label>الساعة<input type="time" name="time" required></label>
+        </div>
+        <label>عدد الأفراد
+          <select name="people"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5+</option></select>
+        </label>
+        <button class="btn solid wide" type="submit">ابعت الحجز</button>
+        <p class="form-msg" role="status" aria-live="polite"></p>
+        <p class="form-note">ده نموذج تجريبي — مفيش بيانات بتتبعت لأي مكان.</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="visit" id="visit">
+    <div class="wrap visit-in">
+      <div>
+        <p class="kicker">زورنا</p>
+        <h2>مستنيينك</h2>
+        <p class="addr">شارع 14، سموحة، الإسكندرية<br>قصاد حديقة الحي</p>
+      </div>
+      <div class="visit-card">
+        <div class="map" aria-hidden="true"><span class="pin"></span></div>
+        <a class="btn line" href="#book">خد الاتجاهات</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p>Harbor Coffee — نموذج تدريبي من تصميم وبرمجة <strong>سامح محمود</strong>.</p>
+    <p>© <span id="y"></span> · صفحة عرض، مش محل حقيقي.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
